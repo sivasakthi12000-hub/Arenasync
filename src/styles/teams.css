@@ -1,0 +1,241 @@
+.sports-container,
+.tournaments-container,
+.teams-container {
+  padding: 1rem;
+  background: var(--bg-color);
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-bg);
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: var(--text-main);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.card:hover {
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.3);
+  border-color: rgba(56, 189, 248, 0.6);
+}
+.card-content {
+  padding: 1rem;
+  flex-grow: 1;
+}
+.card-content h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  color: var(--text-main);
+}
+.card-content p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+  color: var(--text-main);
+}
+.card-actions {
+  padding: 0 1rem 1rem 1rem;
+}
+.btn-details {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: var(--primary);
+  color: var(--bg-color);
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn-details:hover {
+  background: #67e8f9;
+}
+
+/* Teams Header */
+.teams-header {
+  background: var(--card-bg);
+  border-left: 4px solid var(--accent);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 4px;
+  color: var(--text-main);
+}
+.teams-header h1 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  color: var(--text-main);
+}
+.tournament-ref,
+.team-count {
+  margin: 0.5rem 0;
+  color: var(--text-main);
+}
+
+/* Empty State */
+.no-teams {
+  text-align: center;
+  padding: 2rem;
+  background: var(--card-bg);
+  border: 1px dashed var(--card-bg);
+  border-radius: 4px;
+  color: var(--text-main);
+}
+.no-teams p {
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn-primary {
+  background: var(--primary);
+  color: var(--bg-color);
+}
+.btn-primary:hover {
+  background: #67e8f9;
+}
+
+.actions a {
+  margin-right: 1rem;
+  color: var(--primary);
+}
+
+/* Team Profile Page */
+.team-profile-container {
+  padding: 1rem;
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--bg-color);
+}
+.team-header {
+  background: var(--card-bg);
+  border-left: 4px solid var(--accent);
+  border-radius: 4px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  color: var(--text-main);
+}
+.team-header h1 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  color: var(--accent);
+}
+.tournament-link {
+  margin: 0.5rem 0;
+  color: var(--text-main);
+}
+
+/* Team Info Grid */
+.team-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.info-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-bg);
+  border-radius: 4px;
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--text-main);
+}
+.info-card strong {
+  display: block;
+  color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+.info-value {
+  margin: 0;
+  font-size: 1.8rem;
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* Players Section */
+.players-section {
+  margin-bottom: 2rem;
+}
+.players-section h2 {
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 0.5rem;
+}
+.players-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+.player-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-bg);
+  border-radius: 4px;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.jersey-number {
+  background: var(--primary);
+  color: var(--bg-color);
+  width: 50px;
+  height: 50px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+.player-info {
+  flex: 1;
+}
+.player-name {
+  margin: 0;
+  font-weight: bold;
+  color: var(--text-main);
+}
+.player-position {
+  margin: 0.25rem 0 0 0;
+  font-size: 0.9rem;
+  color: #a1a1aa; /* muted gray slightly brighter */
+}
+
+/* Profile Actions */
+.profile-actions {
+  padding-top: 1rem;
+  border-top: 1px solid var(--card-bg);
+}
+.btn-secondary {
+  background: var(--card-bg);
+  color: var(--text-main);
+}
+.btn-secondary:hover {
+  background: #333;
+}
+.not-found {
+  padding: 1rem;
+  text-align: center;
+  color: var(--text-main);
+}
+
+.bracket-container .bracket-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+.match {
+  background: var(--card-bg);
+  padding: 0.5rem;
+  border: 1px solid var(--card-bg);
+}

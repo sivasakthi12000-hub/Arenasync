@@ -1,0 +1,40 @@
+.sports-container,
+.tournaments-container,
+.teams-container {
+  padding: 1rem;
+  background: var(--bg-color);
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-bg);
+  padding: 1rem;
+  border-radius: 4px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--text-main);
+  transition: all 0.3s ease;
+}
+.card:hover {
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.3);
+  border-color: rgba(56, 189, 248, 0.6);
+}
+.actions a {
+  margin-right: 1rem;
+  color: var(--primary);
+}
+.bracket-container .bracket-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+.match {
+  background: var(--card-bg);
+  padding: 0.5rem;
+  border: 1px solid var(--card-bg);
+  color: var(--text-main);
+}

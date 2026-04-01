@@ -1,0 +1,13 @@
+[
+  { "id": 1, "name": "Soccer", "image": "soccer.jpg" },
+  { "id": 2, "name": "Basketball", "image": "basketball.jpg" },
+  { "id": 3, "name": "Tennis", "image": "tennis.jpg" },
+  { "id": 4, "name": "Cricket", "image": "cricket.jpg" },
+  { "id": 5, "name": "Kabaddi", "image": "kabaddi.jpg" },
+  { "id": 6, "name": "Volleyball", "image": "volleyball.jpg" },
+  { "id": 7, "name": "Hockey", "image": "hockey.jpg" },
+  { "id": 8, "name": "Badminton", "image": "badminton.jpg" },
+  { "id": 9, "name": "Table Tennis", "image": "tabletennis.jpg" },
+  { "id": 10, "name": "Swimming", "image": "swimming.jpg" }
+]
+
